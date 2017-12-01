@@ -7,9 +7,9 @@ toc::[]
 
 # Title
 
-. aa
-.. aa
-... aaaa
+* aa
+** aa
+*** aaaa
 
 ## A
 
