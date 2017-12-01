@@ -23,7 +23,7 @@ Welcome to the owaraipedia wiki!
 
 [官方说明文档](https://help.github.com/articles/about-github-wikis/)
 
-## 示例
+### 示例
 
 https://github.com/mcMMO-Dev/mcMMO/wiki/Salvage
 
