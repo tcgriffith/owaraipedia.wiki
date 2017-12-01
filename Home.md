@@ -19,7 +19,7 @@ https://github.com/adam-p/markdown-here/wiki
 3. 保存： 右下角绿色按钮保存
 
 ### 排版
-排版遵从markdown格式，请查看[必备技能](### 必备技能部分)的 markdown
+排版遵从markdown格式，请查看必备技能部分的 markdown
 
 ### 最后
 
