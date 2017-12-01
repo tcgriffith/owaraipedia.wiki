@@ -1,36 +1,3 @@
-{{Infobox Company 
-| company_name = 吉本興業株式會社<br/><small>{{lang|ja|吉本興業株式会社}}</small>
-| company_name_en = Yoshimoto Kogyo Co., Ltd.
-| company_logo = [[File:Yoshimoto Kogyo.svg|100px|吉本興業]]
-| company_type = [[私人公司]]
-| company_slogan = 
-| market_information = 
-| foundation = 創業：1912年（明治45年）4月1日<br />公司成立：1948年（昭和23年）1月7日
-| founder = 吉本吉兵衛
-| location = （大阪本部，登記總部）<br />[[大阪府]][[大阪市]][[中央區 (大阪市)|中央區]][[難波]]千日前11番6號<br />（東京本部）<br />[[東京都]][[新宿區]]新宿5丁目18番21號<br />原新宿區立四谷第五小學校
-| zip_code = [[〒]]542-0075
-| telephone_no = +81 6-6643-1122
-| key_people = 董事長：[[吉野伊佐男]]<br/>總經理：[[大崎洋]]
-| industry = 演藝經紀<br/>電視節目製作
-| products = 
-| capital = 48億695萬6000[[日元]]<br/>（2009年3月31日資料）
-| revenue = 
-| operating_income = 
-| profit = 
-| market_value = 
-| num_employees = 251名（所屬藝人除外）
-| P/E ratio = 
-| earnings per share = 
-| Net asset value = 
-| accounting_period = 3月31日
-| major_shareholder = [[大成土地]] 9.43%<br/>[[日本Trustee服務信託銀行]]（信託口） 5.69%<br/>[[三井住友銀行]] 4.17%<br/>[[三菱東京UFJ銀行]] 3.33%<br/>株式會社Faith 3.14%<br/>[[常盤會館]] 2.94%<br/>（2009年3月31日資料）
-| divisions = 
-| subsid = [[Yoshimoto Creative Agency]]<br/>[[Yoshimoto Fandango]]<br/>[[Yoshimoto R and C]]<br/>[[株式会社ITS]]<br/>[[吉本音樂出版]]
-| homepage = http://www.yoshimoto.co.jp/
-| footnotes = 
-| width = 
-}}
-
 '''吉本興業株式会社'''（Yoshimoto Kogyo Co., Ltd.），通稱'''「吉本」'''、'''「{{lang|ja|よしもと}}」（yoshimoto）'''，[[日本]]的大型[[藝人]][[經紀公司]]、[[電視節目]]製作公司；創業於1912年（明治45年）4月1日，擁有超過百年歷史，是日本最古老的藝能事務所，也是[[吉本興業集團]]的[[母公司]]。總公司設置於[[大阪府]][[大阪市]][[中央區 (大阪市)|中央區]]以及[[東京都]][[千代田區]][[神田神保町]]，吉本方面自2002年以來稱呼大阪總公司為'''大阪本部'''、東京總公司為'''東京本部'''。為[[日本經濟團體聯合會]]與[[日本商品化權協會]]會員。
 
 ==主要幹事==
@@ -347,20 +314,3 @@
 * [[ジミー大西]]
 * [[樋口あゆ子]]
 
-== 相關條目 ==
-* [[讀賣巨人]]（參與前身[[大日本東京棒球俱樂部]]的出資、經營）
-
-== 外部連結 ==
-{{Commonscat|Yoshimoto Kogyo}}
-* [http://www.yoshimoto.co.jp/ 吉本興業官方網站]
-* [http://jp.youtube.com/yoshimotokogyo YouTube吉本興業官方頻道]
-
-{{DEFAULTSORT:Yoshimoto Kogyo}}
-{{Portal bar|日本|音樂|企業}}
-[[Category:吉本興業|*]]
-[[Category:日本藝人經紀公司]]
-[[Category:大阪府公司]]
-[[Category:東京證券交易所已除牌公司]]
-[[Category:新宿區公司]]
-[[Category:1912年成立的公司]]
-[[Category:日本控股公司|Y]]
