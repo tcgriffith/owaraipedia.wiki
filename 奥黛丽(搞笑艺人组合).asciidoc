@@ -13,6 +13,13 @@
 ##### 3-4. 其他
 #### 4. 得奖经历
 
+:toc: macro
+:toc-title:
+:toclevels: 9
+
+
+toc::[]
+
 ***
 
 ## 成员
