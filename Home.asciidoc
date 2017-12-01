@@ -2,6 +2,14 @@
 
 ![](https://i.imgur.com/WZIeL7o.png)
 
+:toc: macro
+:toc-title:
+:toclevels: 9
+
+
+toc::[]
+
+
 Welcome to the owaraipedia wiki!
 ## 使用方法
 
