@@ -2,6 +2,10 @@
 施工中
 ```
 
+![](http://com.horipro.co.jp/cakes/images/Talentprofimg/speed_wagon.jpg)
+
+(图片来源： http://com.horipro.co.jp)
+
 
 **Speed Wagon**（スピードワゴン）是日本的搞笑艺人二人组合。所属事务所为[[HoriPro|HoriPro]]（ホリプロコム）。简称有“SPW”，“スピワ”（Supiwa），“スピワゴ”（Supi Wago），“ワゴン”（Wagon）。
 
