@@ -22,7 +22,7 @@
 
 ## 综艺
 - [[M1大赛]]
-- [[ENGEI GRANDSLAM]]
+- [[Engei Grand Slam]]
 - [[Ametalk]]
 - [[伦敦之心]]
 - [[神舌]]
