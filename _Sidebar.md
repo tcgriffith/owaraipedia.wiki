@@ -5,7 +5,7 @@
     - [[岛田绅助]]
     - [[Tutorial]]
     - [[足球时间]]
-    - [[NON STYLE]]
+    - [[Non Style]]
     - [[黑色美乃滋]]
 
 - [[K DASH]]
